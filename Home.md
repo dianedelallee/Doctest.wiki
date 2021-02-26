@@ -1,3 +1,5 @@
+# Doctest project documentation
+
 Small repository to play with the [doctest](https://docs.python.org/3/library/doctest.html)
 
 you can find several examples on how to use doctest:
